@@ -1,0 +1,60 @@
+{
+  "model_name": "MobileNetV2 (TL + FT)",
+  "class_names": [
+    "buildings",
+    "forest",
+    "glacier",
+    "mountain",
+    "sea",
+    "street"
+  ],
+  "img_size": [
+    150,
+    150
+  ],
+  "selection_metric": "Val Macro F1",
+  "val_macro_f1": 0.9111,
+  "test_accuracy": 0.9173,
+  "macro_f1": 0.9192,
+  "macro_f1_clean": 0.9195,
+  "params": 2265670,
+  "n_train_images": 11227,
+  "n_val_images": 2807,
+  "n_test_images": 3000,
+  "n_test_leak": 16,
+  "split": "StratifiedGroupKFold 80/20 dari seg_train (grup duplikat tidak menyeberang); seg_test sebagai test",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.13.2",
+  "comparison": [
+    {
+      "Model": "Baseline CNN",
+      "Params": 424006,
+      "Epoch jalan / maks": "12 / 30",
+      "Epoch terbaik": 7,
+      "Train Acc": 0.8303,
+      "Val Acc": 0.8333,
+      "Gap Train-Val": -0.003,
+      "Val Macro F1": 0.8338,
+      "Waktu train (menit)": 4.8045,
+      "Test Accuracy": 0.8227,
+      "Test Macro F1": 0.8238,
+      "Test Macro F1 (bersih)": 0.8239,
+      "Selisih Val-Test Acc": 0.0106
+    },
+    {
+      "Model": "MobileNetV2 (TL + FT)",
+      "Params": 2265670,
+      "Epoch jalan / maks": "30 / 30",
+      "Epoch terbaik": 30,
+      "Train Acc": 0.9382,
+      "Val Acc": 0.9099,
+      "Gap Train-Val": 0.0283,
+      "Val Macro F1": 0.9111,
+      "Waktu train (menit)": 8.8872,
+      "Test Accuracy": 0.9173,
+      "Test Macro F1": 0.9192,
+      "Test Macro F1 (bersih)": 0.9195,
+      "Selisih Val-Test Acc": -0.0075
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Dibuat otomatis oleh notebook Kaggle. Gunakan Python 3.10–3.12.
+# TensorFlow & Keras dikunci ke versi yang dipakai saat training (wajib sama agar model bisa dimuat).
+# Mac Apple Silicon: ganti 'tensorflow-cpu' menjadi 'tensorflow'.
+tensorflow-cpu==2.21.0
+keras==3.13.2
+streamlit==1.66.1
+plotly==7.1.0
+pillow>=10,<13
+pandas>=2.1,<4
